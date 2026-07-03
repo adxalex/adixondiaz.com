@@ -21,9 +21,6 @@ const translations = {
       ctaProjects: "Ver proyectos",
       ctaContact: "Contacto"
     },
-    banner: {
-      caption: "Observando sistemas, señales y datos — todos los días."
-    },
     about: {
       heading: "Sobre mí",
       paragraph: "Ingeniero de Observabilidad y SRE con experiencia sólida en Elasticsearch (Elastic Stack completo) y Dynatrace, las dos plataformas de referencia en monitorización empresarial. Actualmente lidero la migración de múltiples integraciones de clientes desde Elasticsearch hacia Dynatrace, con desarrollo en Python para autenticación vía API y extracción de datos, además de mantenimiento de instrumentación de trazabilidad con OpenTelemetry ya implementada (envío de datos en formato OTLP, identificación de trazas padre-hijo por trace ID). He diseñado, implementado y operado plataformas de observabilidad end-to-end en entornos críticos y regulados, cubriendo métricas, logs y trazas, definición de SLO/SLI, automatización de despliegues y resolución proactiva de incidencias. Combino profundidad técnica con comunicación clara hacia cliente: gestión estructurada de tickets, seguimiento de acuerdos de servicio y mantenimiento de la comunicación durante toda la incidencia. En paralelo, estoy cursando un bootcamp de AI Engineering (The Bridge, desde mayo 2026) para incorporar automatización basada en IA a la práctica de observabilidad."
@@ -157,9 +154,6 @@ const translations = {
       lead: "I design, implement, and operate end-to-end observability platforms in critical, regulated environments.",
       ctaProjects: "View projects",
       ctaContact: "Contact"
-    },
-    banner: {
-      caption: "Watching systems, signals, and data — every single day."
     },
     about: {
       heading: "About me",
